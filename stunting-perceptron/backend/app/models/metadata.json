@@ -1,0 +1,462 @@
+{
+  "nama_model": "Single Layer Perceptron",
+  "fitur": [
+    "umur_bulan",
+    "jenis_kelamin",
+    "tinggi_badan",
+    "berat_badan",
+    "lingkar_kepala"
+  ],
+  "learning_rate": 0.01,
+  "max_epochs": 1000,
+  "patience": 50,
+  "jumlah_epoch": 75,
+  "alasan_berhenti": "tidak_ada_perbaikan",
+  "jumlah_data_training": 240,
+  "jumlah_data_testing": 60,
+  "tanggal_pelatihan": "2026-07-13T05:12:10.057722+00:00",
+  "distribusi_kelas": {
+    "keseluruhan": {
+      "normal": 215,
+      "stunting": 85
+    },
+    "training": {
+      "normal": 172,
+      "stunting": 68
+    },
+    "testing": {
+      "normal": 43,
+      "stunting": 17
+    }
+  },
+  "catatan_split": "Pembagian menggunakan stratify berdasarkan target.",
+  "preprocessing": {
+    "jumlah_data_awal": 300,
+    "jumlah_data_valid": 300,
+    "jumlah_data_tidak_valid": 0,
+    "alasan_data_tidak_valid": {
+      "nilai_kosong_atau_format_tidak_valid": 0,
+      "umur_bulan_di_luar_batas": 0,
+      "tinggi_badan_di_luar_batas": 0,
+      "berat_badan_di_luar_batas": 0,
+      "lingkar_kepala_di_luar_batas": 0
+    },
+    "kolom_ditemukan": {
+      "Jenis Kelamin": "jenis_kelamin",
+      "Umur (Bulan)": "umur_bulan",
+      "Tinggi Badan (cm)": "tinggi_badan",
+      "Berat Badan (kg)": "berat_badan",
+      "Lingkar Kepala (cm)": "lingkar_kepala",
+      "Z-Score TB/U": "z_score_tb_u",
+      "Kategori TB/U": "kategori_tb_u",
+      "Status Gizi (Label)": "status_gizi"
+    },
+    "sumber_target": "status_gizi",
+    "fitur_model": [
+      "umur_bulan",
+      "jenis_kelamin",
+      "tinggi_badan",
+      "berat_badan",
+      "lingkar_kepala"
+    ]
+  },
+  "metrics": {
+    "accuracy": 0.816667,
+    "precision": 0.6875,
+    "recall": 0.647059,
+    "f1_score": 0.666667,
+    "specificity": 0.883721,
+    "confusion_matrix": [
+      [
+        38,
+        5
+      ],
+      [
+        6,
+        11
+      ]
+    ],
+    "true_positive": 11,
+    "true_negative": 38,
+    "false_positive": 5,
+    "false_negative": 6,
+    "training_history": [
+      {
+        "epoch": 1,
+        "jumlah_kesalahan": 77,
+        "akurasi_training": 0.679167
+      },
+      {
+        "epoch": 2,
+        "jumlah_kesalahan": 63,
+        "akurasi_training": 0.7375
+      },
+      {
+        "epoch": 3,
+        "jumlah_kesalahan": 59,
+        "akurasi_training": 0.754167
+      },
+      {
+        "epoch": 4,
+        "jumlah_kesalahan": 53,
+        "akurasi_training": 0.779167
+      },
+      {
+        "epoch": 5,
+        "jumlah_kesalahan": 50,
+        "akurasi_training": 0.791667
+      },
+      {
+        "epoch": 6,
+        "jumlah_kesalahan": 48,
+        "akurasi_training": 0.8
+      },
+      {
+        "epoch": 7,
+        "jumlah_kesalahan": 51,
+        "akurasi_training": 0.7875
+      },
+      {
+        "epoch": 8,
+        "jumlah_kesalahan": 49,
+        "akurasi_training": 0.795833
+      },
+      {
+        "epoch": 9,
+        "jumlah_kesalahan": 45,
+        "akurasi_training": 0.8125
+      },
+      {
+        "epoch": 10,
+        "jumlah_kesalahan": 43,
+        "akurasi_training": 0.820833
+      },
+      {
+        "epoch": 11,
+        "jumlah_kesalahan": 46,
+        "akurasi_training": 0.808333
+      },
+      {
+        "epoch": 12,
+        "jumlah_kesalahan": 47,
+        "akurasi_training": 0.804167
+      },
+      {
+        "epoch": 13,
+        "jumlah_kesalahan": 53,
+        "akurasi_training": 0.779167
+      },
+      {
+        "epoch": 14,
+        "jumlah_kesalahan": 48,
+        "akurasi_training": 0.8
+      },
+      {
+        "epoch": 15,
+        "jumlah_kesalahan": 44,
+        "akurasi_training": 0.816667
+      },
+      {
+        "epoch": 16,
+        "jumlah_kesalahan": 45,
+        "akurasi_training": 0.8125
+      },
+      {
+        "epoch": 17,
+        "jumlah_kesalahan": 45,
+        "akurasi_training": 0.8125
+      },
+      {
+        "epoch": 18,
+        "jumlah_kesalahan": 52,
+        "akurasi_training": 0.783333
+      },
+      {
+        "epoch": 19,
+        "jumlah_kesalahan": 46,
+        "akurasi_training": 0.808333
+      },
+      {
+        "epoch": 20,
+        "jumlah_kesalahan": 48,
+        "akurasi_training": 0.8
+      },
+      {
+        "epoch": 21,
+        "jumlah_kesalahan": 44,
+        "akurasi_training": 0.816667
+      },
+      {
+        "epoch": 22,
+        "jumlah_kesalahan": 50,
+        "akurasi_training": 0.791667
+      },
+      {
+        "epoch": 23,
+        "jumlah_kesalahan": 43,
+        "akurasi_training": 0.820833
+      },
+      {
+        "epoch": 24,
+        "jumlah_kesalahan": 45,
+        "akurasi_training": 0.8125
+      },
+      {
+        "epoch": 25,
+        "jumlah_kesalahan": 38,
+        "akurasi_training": 0.841667
+      },
+      {
+        "epoch": 26,
+        "jumlah_kesalahan": 48,
+        "akurasi_training": 0.8
+      },
+      {
+        "epoch": 27,
+        "jumlah_kesalahan": 42,
+        "akurasi_training": 0.825
+      },
+      {
+        "epoch": 28,
+        "jumlah_kesalahan": 40,
+        "akurasi_training": 0.833333
+      },
+      {
+        "epoch": 29,
+        "jumlah_kesalahan": 44,
+        "akurasi_training": 0.816667
+      },
+      {
+        "epoch": 30,
+        "jumlah_kesalahan": 38,
+        "akurasi_training": 0.841667
+      },
+      {
+        "epoch": 31,
+        "jumlah_kesalahan": 47,
+        "akurasi_training": 0.804167
+      },
+      {
+        "epoch": 32,
+        "jumlah_kesalahan": 46,
+        "akurasi_training": 0.808333
+      },
+      {
+        "epoch": 33,
+        "jumlah_kesalahan": 42,
+        "akurasi_training": 0.825
+      },
+      {
+        "epoch": 34,
+        "jumlah_kesalahan": 38,
+        "akurasi_training": 0.841667
+      },
+      {
+        "epoch": 35,
+        "jumlah_kesalahan": 40,
+        "akurasi_training": 0.833333
+      },
+      {
+        "epoch": 36,
+        "jumlah_kesalahan": 40,
+        "akurasi_training": 0.833333
+      },
+      {
+        "epoch": 37,
+        "jumlah_kesalahan": 40,
+        "akurasi_training": 0.833333
+      },
+      {
+        "epoch": 38,
+        "jumlah_kesalahan": 39,
+        "akurasi_training": 0.8375
+      },
+      {
+        "epoch": 39,
+        "jumlah_kesalahan": 51,
+        "akurasi_training": 0.7875
+      },
+      {
+        "epoch": 40,
+        "jumlah_kesalahan": 43,
+        "akurasi_training": 0.820833
+      },
+      {
+        "epoch": 41,
+        "jumlah_kesalahan": 44,
+        "akurasi_training": 0.816667
+      },
+      {
+        "epoch": 42,
+        "jumlah_kesalahan": 45,
+        "akurasi_training": 0.8125
+      },
+      {
+        "epoch": 43,
+        "jumlah_kesalahan": 44,
+        "akurasi_training": 0.816667
+      },
+      {
+        "epoch": 44,
+        "jumlah_kesalahan": 38,
+        "akurasi_training": 0.841667
+      },
+      {
+        "epoch": 45,
+        "jumlah_kesalahan": 40,
+        "akurasi_training": 0.833333
+      },
+      {
+        "epoch": 46,
+        "jumlah_kesalahan": 45,
+        "akurasi_training": 0.8125
+      },
+      {
+        "epoch": 47,
+        "jumlah_kesalahan": 46,
+        "akurasi_training": 0.808333
+      },
+      {
+        "epoch": 48,
+        "jumlah_kesalahan": 43,
+        "akurasi_training": 0.820833
+      },
+      {
+        "epoch": 49,
+        "jumlah_kesalahan": 44,
+        "akurasi_training": 0.816667
+      },
+      {
+        "epoch": 50,
+        "jumlah_kesalahan": 44,
+        "akurasi_training": 0.816667
+      },
+      {
+        "epoch": 51,
+        "jumlah_kesalahan": 44,
+        "akurasi_training": 0.816667
+      },
+      {
+        "epoch": 52,
+        "jumlah_kesalahan": 41,
+        "akurasi_training": 0.829167
+      },
+      {
+        "epoch": 53,
+        "jumlah_kesalahan": 43,
+        "akurasi_training": 0.820833
+      },
+      {
+        "epoch": 54,
+        "jumlah_kesalahan": 41,
+        "akurasi_training": 0.829167
+      },
+      {
+        "epoch": 55,
+        "jumlah_kesalahan": 48,
+        "akurasi_training": 0.8
+      },
+      {
+        "epoch": 56,
+        "jumlah_kesalahan": 47,
+        "akurasi_training": 0.804167
+      },
+      {
+        "epoch": 57,
+        "jumlah_kesalahan": 41,
+        "akurasi_training": 0.829167
+      },
+      {
+        "epoch": 58,
+        "jumlah_kesalahan": 44,
+        "akurasi_training": 0.816667
+      },
+      {
+        "epoch": 59,
+        "jumlah_kesalahan": 43,
+        "akurasi_training": 0.820833
+      },
+      {
+        "epoch": 60,
+        "jumlah_kesalahan": 44,
+        "akurasi_training": 0.816667
+      },
+      {
+        "epoch": 61,
+        "jumlah_kesalahan": 44,
+        "akurasi_training": 0.816667
+      },
+      {
+        "epoch": 62,
+        "jumlah_kesalahan": 41,
+        "akurasi_training": 0.829167
+      },
+      {
+        "epoch": 63,
+        "jumlah_kesalahan": 43,
+        "akurasi_training": 0.820833
+      },
+      {
+        "epoch": 64,
+        "jumlah_kesalahan": 44,
+        "akurasi_training": 0.816667
+      },
+      {
+        "epoch": 65,
+        "jumlah_kesalahan": 45,
+        "akurasi_training": 0.8125
+      },
+      {
+        "epoch": 66,
+        "jumlah_kesalahan": 41,
+        "akurasi_training": 0.829167
+      },
+      {
+        "epoch": 67,
+        "jumlah_kesalahan": 41,
+        "akurasi_training": 0.829167
+      },
+      {
+        "epoch": 68,
+        "jumlah_kesalahan": 43,
+        "akurasi_training": 0.820833
+      },
+      {
+        "epoch": 69,
+        "jumlah_kesalahan": 41,
+        "akurasi_training": 0.829167
+      },
+      {
+        "epoch": 70,
+        "jumlah_kesalahan": 43,
+        "akurasi_training": 0.820833
+      },
+      {
+        "epoch": 71,
+        "jumlah_kesalahan": 44,
+        "akurasi_training": 0.816667
+      },
+      {
+        "epoch": 72,
+        "jumlah_kesalahan": 45,
+        "akurasi_training": 0.8125
+      },
+      {
+        "epoch": 73,
+        "jumlah_kesalahan": 41,
+        "akurasi_training": 0.829167
+      },
+      {
+        "epoch": 74,
+        "jumlah_kesalahan": 45,
+        "akurasi_training": 0.8125
+      },
+      {
+        "epoch": 75,
+        "jumlah_kesalahan": 40,
+        "akurasi_training": 0.833333
+      }
+    ]
+  },
+  "status_model": "siap"
+}
